@@ -26,7 +26,7 @@ with st.sidebar:
     value="/opt/render/project/src/workspace",
     help="Folder containing writable M-SPARC cases and outputs.",
 )
-    msparc_text = st.text_input(
+     msparc_text = st.text_input(
         "M-SPARC repository",
         value=str(Path.cwd() / "M-SPARC-master"),
         help="Extracted M-SPARC repository containing src/, doc/, tests/, and psps/.",
