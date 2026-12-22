@@ -21,14 +21,15 @@ with st.sidebar:
         type="password",
         help="Used only when a request needs language-model reasoning. Routine run/read/sweep actions use local fast paths.",
     )
-    workspace_text = st.text_input(
-    "Simulation workspace",
-    value="/opt/render/project/src/workspace",
-    help="Folder containing writable M-SPARC cases and outputs.",
-)
-     msparc_text = st.text_input(
+       workspace_text = st.text_input(
+        "Simulation workspace",
+        value="/opt/render/project/src/workspace",
+        help="Folder containing writable M-SPARC cases and outputs.",
+    )
+
+    msparc_text = st.text_input(
         "M-SPARC repository",
-        value=str(Path.cwd() / "M-SPARC-master"),
+        value="/opt/render/project/src/M-SPARC-master",
         help="Extracted M-SPARC repository containing src/, doc/, tests/, and psps/.",
     )
     model = st.selectbox(
