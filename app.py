@@ -22,10 +22,10 @@ with st.sidebar:
         help="Used only when a request needs language-model reasoning. Routine run/read/sweep actions use local fast paths.",
     )
     workspace_text = st.text_input(
-        "Simulation workspace",
-        value=str(Path.cwd() / "workspace"),
-        help="Folder containing writable M-SPARC cases and outputs.",
-    )
+    "Simulation workspace",
+    value="/opt/render/project/src/workspace",
+    help="Folder containing writable M-SPARC cases and outputs.",
+)
     msparc_text = st.text_input(
         "M-SPARC repository",
         value=str(Path.cwd() / "M-SPARC-master"),
